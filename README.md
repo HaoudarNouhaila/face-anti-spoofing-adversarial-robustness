@@ -9,7 +9,7 @@ This project investigates both dimensions on the LCC-FASD dataset:
 1. **Classification performance through transfer learning.** An ImageNet-pretrained Swin Transformer (Swin-B) is adapted to FAS with five fine-tuning strategies, from training only the classification head to full fine-tuning.
 2. **Adversarial robustness.** The selected model is evaluated under white-box FGSM and PGD attacks, then retrained with PGD-based adversarial training, and both models are compared on clean and perturbed images.
 
-The complete pipeline is contained in a single Kaggle notebook. All results reported here come from its recorded outputs; no experiment was re-run for this repository. The work was carried out as a group academic project.
+The complete pipeline is contained in a single Kaggle notebook, and all results reported here come from the experiments executed in it. The work was carried out as a group academic project.
 
 ## Research Objectives
 
@@ -78,7 +78,7 @@ The experimental pipeline consists of the following steps, all implemented in [`
 | Seed | 42 (Python, NumPy, PyTorch; deterministic cuDNN) |
 | Hardware | Kaggle notebook, NVIDIA Tesla T4 GPU |
 
-**Checkpoint used for evaluation.** The training loop is designed to keep the weights with the highest validation F1-score, but it stores them with a shallow `state_dict().copy()`. The stored tensors share memory with the live parameters, so the weights evaluated on the test split and saved to disk are those of the **final epoch** of each run. All reported evaluation-split results therefore correspond to final-epoch weights. The code is kept unchanged so that it matches the recorded outputs; the notebook documents this behaviour where it occurs.
+**Checkpoint used for evaluation.** The training loop is designed to keep the weights with the highest validation F1-score, but it stores them with a shallow `state_dict().copy()`. The stored tensors share memory with the live parameters, so the weights evaluated on the test split and saved to disk are those of the **final epoch** of each run. All reported evaluation-split results therefore correspond to final-epoch weights. The notebook documents this behaviour where it occurs.
 
 **Metric conventions.** Predictions use the argmax of the two logits (equivalently, a 0.5 threshold on the softmax probability of the spoof class). Precision and F1-score are computed with the spoof class as the positive class (`pos_label=1`), and ROC-AUC uses the predicted probability of the spoof class.
 
@@ -276,11 +276,11 @@ pip install -r requirements.txt
 pip install jupyter
 ```
 
-For GPU execution, install the PyTorch build that matches the local CUDA version, following the instructions on [pytorch.org](https://pytorch.org/get-started/locally/), before installing the other requirements. The original Kaggle environment used Python 3.12; package versions were not pinned because they were not recorded during the experiments.
+For GPU execution, install the PyTorch build that matches the local CUDA version, following the instructions on [pytorch.org](https://pytorch.org/get-started/locally/), before installing the other requirements. The Kaggle environment used Python 3.12. The exact package versions used in the experiments were not recorded, so `requirements.txt` lists the packages without version constraints.
 
 ## Reproducibility
 
-The results presented in this repository come from the original experiments executed on Kaggle on 5 April 2026. The repository was not re-executed: the notebook, CSV files and figures report or are generated from the recorded outputs of that run.
+The results presented here come from the experiments executed on Kaggle on 5 April 2026. The notebook contains the outputs of that run, and the CSV files and figures are derived from those outputs.
 
 **On Kaggle.**
 

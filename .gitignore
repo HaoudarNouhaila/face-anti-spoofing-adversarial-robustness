@@ -1,0 +1,60 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.mypy_cache/
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environments and secrets
+.venv/
+venv/
+.env
+.env.*
+kaggle.json
+
+# Editors and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Data and model weights
+data/
+datasets/
+checkpoints/
+weights/
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+
+# Archives, papers, slides and LaTeX sources
+*.zip
+*.pdf
+*.ppt
+*.pptx
+*.docx
+*.tex
+*.bib
+*.bbl
+*.aux
+*.bst
+*.cls
+*.sty
+*.log
+*.blg
+*.synctex.gz
+*.toc
+*.out
+*.fls
+*.fdb_latexmk
+Group_5/
+article_face_anti_spoofing/
+
+# Internal instruction files
+CLAUDE.md
+AGENTS.md
+.claude/

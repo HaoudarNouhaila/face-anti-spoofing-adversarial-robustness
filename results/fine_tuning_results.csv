@@ -1,0 +1,6 @@
+strategy,trainable_components,trainable_parameters,trainable_parameters_pct,best_val_f1,final_epoch_val_f1,test_loss,test_accuracy,test_precision,test_f1,test_roc_auc,derived_bona_fide_accepted,derived_bona_fide_rejected,derived_attack_accepted,derived_attack_rejected,derived_attack_acceptance_rate,derived_bona_fide_rejection_rate
+freeze_all,classification head,2050,0.0,0.645058,0.6451,0.6769,0.6524,0.9974,0.7790,0.9424,302,12,2623,4643,0.360996,0.038217
+finetune_1,stage 4 + classification head,27306562,31.5,0.995688,0.9943,0.0927,0.9794,0.9942,0.9892,0.9848,272,42,114,7152,0.015690,0.133758
+finetune_2,stages 3-4 + classification head,84624482,97.6,0.994503,0.9919,0.0924,0.9839,0.9960,0.9916,0.9880,285,29,93,7173,0.012799,0.092357
+finetune_3,stages 2-4 + classification head,86338802,99.5,0.989748,0.9879,0.0842,0.9770,0.9962,0.9879,0.9915,287,27,147,7119,0.020231,0.085987
+finetune_all,all parameters,86745274,100.0,0.993513,0.9923,0.1006,0.9821,0.9956,0.9906,0.9892,282,32,104,7162,0.014313,0.101911

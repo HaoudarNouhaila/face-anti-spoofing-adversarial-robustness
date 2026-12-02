@@ -1,0 +1,7 @@
+model,condition,attack,epsilon_linf_normalized,step_size,steps,random_start,accuracy,precision,f1,roc_auc,derived_bona_fide_accepted,derived_bona_fide_rejected,derived_attack_accepted,derived_attack_rejected,derived_attack_acceptance_rate,derived_bona_fide_rejection_rate
+baseline_finetune_2,clean,none,,,,,0.983905,0.995973,0.991568,0.987965,285,29,93,7173,0.012799,0.092357
+baseline_finetune_2,fgsm,FGSM,0.01,,1,no,0.431135,0.953067,0.590348,0.462877,161,153,4159,3107,0.572392,0.487261
+baseline_finetune_2,pgd,PGD,0.01,0.0025,10,yes,0.013325,0.243373,0.026299,0.000003,0,314,7165,101,0.986100,1.000000
+pgd_adversarial_training,clean,none,,,,,0.982586,0.990917,0.990917,0.984977,248,66,66,7200,0.009083,0.210191
+pgd_adversarial_training,fgsm,FGSM,0.01,,1,no,0.865303,0.992586,0.924954,0.936359,267,47,974,6292,0.134049,0.149682
+pgd_adversarial_training,pgd,PGD,0.01,0.0025,10,yes,0.591425,0.977549,0.733729,0.673168,216,98,2999,4267,0.412744,0.312102

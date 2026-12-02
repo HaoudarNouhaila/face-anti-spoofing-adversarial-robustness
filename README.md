@@ -311,6 +311,3 @@ The results presented here come from the experiments executed on Kaggle on 5 Apr
 - A. Madry, A. Makelov, L. Schmidt, D. Tsipras, A. Vladu. *Towards Deep Learning Models Resistant to Adversarial Attacks.* ICLR, 2018. [arXiv:1706.06083](https://arxiv.org/abs/1706.06083)
 - R. Wightman. *PyTorch Image Models (timm).* [github.com/huggingface/pytorch-image-models](https://github.com/huggingface/pytorch-image-models)
 
-## License and Data Use
-
-No open-source license is attached to this repository; all rights are reserved by the project authors. The LCC-FASD dataset and the pretrained Swin Transformer weights are provided by their respective owners under their own terms and are not redistributed here.
